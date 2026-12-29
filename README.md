@@ -1,1 +1,1 @@
-# secom-yield-platformtest
+# secom-yield-platform
