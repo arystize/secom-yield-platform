@@ -1,10 +1,12 @@
 # SECOM yield platform: spec
 
 ## Users and questions
-- User: test engineer (SECOM label = line test result). TODO: 1 sentence on why they care.
+- User: test engineer (SECOM label = line test result). - User: test engineer (SECOM label = line test result).
+  Why they care: they own yield monitoring; fails cost money and output,
+  and a weekly yield view finds leads without manual digging.
 - Q1: How does WEEKLY yield change over the period, and which weeks drop below normal?
 - Q2: Which sensors differ most between passing and failing runs? (a lead to investigate, not a cause)
-- Q3: Which sensors can we trust? Flag sensors missing in more than __% of runs (TODO: pick %).
+- Q3: Which sensors can we trust? Flag sensors missing in more than 20% of runs.Weaker comparisons of pass and fail. If sensor missing in 20% then there are only abt 80 comparisons made
 
 ## Grain
 - One row = one production run (wafer or lot unknown).
